@@ -1,3 +1,5 @@
+###API Reference
+
 **Methods**
 
 * Scale(float scaleRed, float scaleGreen, float scaleBlue, float scaleOpacity) - Scale the RGB and opacity to the provided values
@@ -12,7 +14,7 @@
 * SetBrightness(float brightness) - Sets a new brightnrss value
 * SetContrast(float contrast) - Sets a new contrast value
 
-**Examples**
+###Examples
 
 _Use the ColorMatrix in the Paint event to filter RGB and HSV values of the image_
 
